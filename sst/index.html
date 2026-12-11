@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-PV0C4VY3LD"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-PV0C4VY3LD');
+    </script>
+    <script type="text/javascript">
+        (function(c,l,a,r,i,t,y){
+            c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+            t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+            y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+        })(window, document, "clarity", "script", "w7k6e3mb6d");
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <link rel="icon" href="../favicon.png" type="image/png">
+    <link rel="apple-touch-icon" href="../favicon.png">
+    <meta name="description" content="AtlasLab SST é o sistema de saúde e segurança do trabalho. Exame, treinamento e EPI ficam na mesma base.">
+    <title>AtlasLab SST | Exame, treinamento e EPI</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../agency.css">
+    <style>
+        .sst-page .hero-copy h1 {
+            max-width: 16ch;
+        }
+
+        .product-screen {
+            border-radius: 22px;
+            border: 1px solid rgba(148, 163, 184, 0.16);
+            background: #0c111b;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+        }
+
+        .product-bar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 14px 16px;
+            border-bottom: 1px solid rgba(148, 163, 184, 0.12);
+        }
+
+        .product-brand {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 0.84rem;
+            font-weight: 700;
+        }
+
+        .product-dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 999px;
+            background: var(--accent);
+        }
+
+        .product-live {
+            color: var(--accent-strong);
+            font-size: 0.72rem;
+            font-weight: 700;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+        }
+
+        .product-tabs {
+            display: flex;
+            gap: 8px;
+            padding: 12px 14px 0;
+        }
+
+        .product-tab {
+            padding: 8px 12px;
+            border-radius: 999px;
+            color: var(--muted);
+            font-size: 0.78rem;
+            font-weight: 600;
+            border: 1px solid transparent;
+        }
+
+        .product-tab.is-on {
+            color: #10150a;
+            background: linear-gradient(135deg, var(--accent-strong), var(--accent));
+        }
+
+        .product-metrics {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 8px;
+            padding: 12px 14px;
+        }
+
+        .product-metric {
+            padding: 10px 12px;
+            border-radius: 14px;
+            background: rgba(148, 163, 184, 0.06);
+            border: 1px solid rgba(148, 163, 184, 0.12);
+        }
+
+        .product-metric strong {
+            display: block;
+            font-size: 1.15rem;
+        }
+
+        .product-metric span {
+            color: var(--muted);
+            font-size: 0.75rem;
+        }
+
+        .product-body {
+            display: grid;
+            gap: 8px;
+            padding: 0 14px 14px;
+        }
+
+        .product-row {
+            display: grid;
+            grid-template-columns: 1.1fr 0.9fr auto;
+            gap: 10px;
+            align-items: center;
+            padding: 12px;
+            border-radius: 14px;
+            background: rgba(148, 163, 184, 0.06);
+            border: 1px solid rgba(148, 163, 184, 0.12);
+        }
+
+        .product-row strong {
+            display: block;
+            font-size: 0.92rem;
+        }
+
+        .product-row span {
+            color: var(--muted);
+            font-size: 0.82rem;
+            line-height: 1.45;
+        }
+
+        .product-status {
+            width: fit-content;
+            justify-self: start;
+            padding: 6px 10px;
+            border-radius: 999px;
+            background: rgba(209, 226, 6, 0.14);
+            color: var(--accent-strong);
+            font-size: 0.72rem;
+            font-weight: 700;
+            letter-spacing: 0.04em;
+            text-transform: uppercase;
+            white-space: nowrap;
+        }
+
+        .product-status--wait {
+            background: rgba(148, 163, 184, 0.14);
+            color: var(--text);
+        }
+
+        .product-status--alert {
+            background: rgba(251, 146, 60, 0.16);
+            color: #fdba74;
+        }
+
+        .scope-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 18px;
+        }
+
+        .scope-list {
+            margin-top: 16px;
+            padding: 0;
+            list-style: none;
+            display: grid;
+            gap: 10px;
+        }
+
+        .scope-list li {
+            color: var(--muted);
+            line-height: 1.6;
+            padding-left: 16px;
+            position: relative;
+        }
+
+        .scope-list li::before {
+            content: "";
+            position: absolute;
+            left: 0;
+            top: 0.65em;
+            width: 6px;
+            height: 6px;
+            border-radius: 999px;
+            background: var(--accent);
+        }
+
+        @media (max-width: 860px) {
+            .scope-grid,
+            .product-row,
+            .product-metrics {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body class="agency-page sst-page">
+    <header class="site-header">
+        <div class="shell nav-row">
+            <a href="../" class="brand" aria-label="AtlasLab SST">
+                <img src="../images/atlaslab-logo.png" alt="AtlasLab" class="brand-logo" width="200" height="48" decoding="async">
+                <span class="brand-script brand-script--sst">SST</span>
+            </a>
+
+            <nav class="site-nav" aria-label="Navegação da página">
+                <a href="#produto">Produto</a>
+                <a href="#escopo">Escopo</a>
+                <a href="#ciclo">Implantação</a>
+            </nav>
+
+            <a class="header-cta" href="https://wa.me/5551995126599?text=Ol%C3%A1%2C%20quero%20uma%20demonstra%C3%A7%C3%A3o%20do%20AtlasLab%20SST." target="_blank" rel="noopener noreferrer">Solicitar demonstração</a>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="shell hero-grid">
+                <div class="hero-copy">
+                    <span class="pill">AtlasLab SST</span>
+                    <h1>Exame, treinamento e EPI no mesmo sistema.</h1>
+                    <p>O AtlasLab SST é o sistema de saúde e segurança do trabalho. O colaborador, o exame, o treinamento e a entrega de EPI ficam na mesma base. A tela mostra o que vence e o que já venceu.</p>
+
+                    <div class="hero-actions">
+                        <a class="button button-primary" href="https://wa.me/5551995126599?text=Ol%C3%A1%2C%20quero%20uma%20demonstra%C3%A7%C3%A3o%20do%20AtlasLab%20SST." target="_blank" rel="noopener noreferrer">Solicitar demonstração</a>
+                    </div>
+
+                    <ul class="hero-highlights" aria-label="O que o sistema cobre">
+                        <li>
+                            <strong>Exames</strong>
+                            <span>ASO admissional, periódico e demissional, com data e vencimento.</span>
+                        </li>
+                        <li>
+                            <strong>Treinamentos</strong>
+                            <span>Quem fez, quem está vencido e a data do próximo.</span>
+                        </li>
+                        <li>
+                            <strong>EPI</strong>
+                            <span>O que foi entregue, para quem e em que data.</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="hero-panel" id="produto" style="scroll-margin-top: 96px;">
+                    <div class="product-screen" aria-label="Tela inicial do AtlasLab SST">
+                        <div class="product-bar">
+                            <span class="product-brand"><span class="product-dot"></span> AtlasLab SST</span>
+                            <span class="product-live">Hoje</span>
+                        </div>
+                        <div class="product-tabs" aria-hidden="true">
+                            <span class="product-tab is-on">Exames</span>
+                            <span class="product-tab">Treinamentos</span>
+                            <span class="product-tab">EPI</span>
+                        </div>
+                        <div class="product-metrics">
+                            <div class="product-metric"><strong>42</strong><span>Colaboradores ativos</span></div>
+                            <div class="product-metric"><strong>6</strong><span>Exames a vencer</span></div>
+                            <div class="product-metric"><strong>4</strong><span>Treinamentos vencidos</span></div>
+                        </div>
+                        <div class="product-body">
+                            <div class="product-row">
+                                <strong>Ana Ribeiro</strong>
+                                <span>ASO periódico</span>
+                                <span class="product-status product-status--alert">Vence em 12 dias</span>
+                            </div>
+                            <div class="product-row">
+                                <strong>Carlos Melo</strong>
+                                <span>Treinamento NR-35</span>
+                                <span class="product-status product-status--wait">Vencido</span>
+                            </div>
+                            <div class="product-row">
+                                <strong>Pedro Alves</strong>
+                                <span>EPI luva e capacete</span>
+                                <span class="product-status">Entregue</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="escopo">
+            <div class="shell">
+                <div class="section-heading">
+                    <span class="eyebrow">Escopo</span>
+                    <h2>O que a primeira versão cobre.</h2>
+                    <p>O AtlasLab SST nasce com a rotina que hoje vive em planilha: quem trabalha, qual exame vence, qual treinamento está atrasado e qual EPI foi entregue.</p>
+                </div>
+
+                <div class="scope-grid">
+                    <article class="feature-card">
+                        <h3>Entra</h3>
+                        <ul class="scope-list">
+                            <li>Colaborador, função e setor.</li>
+                            <li>Exames ocupacionais e vencimento.</li>
+                            <li>Treinamentos com data e validade.</li>
+                            <li>Entrega de EPI com responsável e data.</li>
+                        </ul>
+                    </article>
+                    <article class="feature-card">
+                        <h3>Fica de fora</h3>
+                        <ul class="scope-list">
+                            <li>eSocial completo no primeiro mês.</li>
+                            <li>Prontuário clínico da medicina.</li>
+                            <li>Licenças ambientais.</li>
+                            <li>Todas as normas de uma vez.</li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="ciclo">
+            <div class="shell">
+                <div class="section-heading">
+                    <span class="eyebrow">Implantação</span>
+                    <h2>Quatro passos até a rotina rodar.</h2>
+                    <p>A empresa sai da planilha e passa a controlar exame, treinamento e EPI no AtlasLab SST.</p>
+                </div>
+
+                <div class="process-grid">
+                    <article class="process-card">
+                        <span class="process-step">01</span>
+                        <h3>Diagnóstico</h3>
+                        <p>Como a empresa controla exame, treinamento e EPI hoje, e o que precisa existir no primeiro mês.</p>
+                    </article>
+                    <article class="process-card">
+                        <span class="process-step">02</span>
+                        <h3>Base</h3>
+                        <p>Colaboradores, funções e setores entram no sistema.</p>
+                    </article>
+                    <article class="process-card">
+                        <span class="process-step">03</span>
+                        <h3>Rotina</h3>
+                        <p>Exames, treinamentos e entregas de EPI passam a ser lançados no AtlasLab SST.</p>
+                    </article>
+                    <article class="process-card">
+                        <span class="process-step">04</span>
+                        <h3>Publicação</h3>
+                        <p>A equipe trabalha no sistema, com a lista do que vence e do que já venceu.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta-section">
+            <div class="shell">
+                <div class="cta-card">
+                    <div>
+                        <span class="eyebrow">Demonstração</span>
+                        <h2>Veja o exame que vence e o treinamento que já venceu.</h2>
+                        <p>A conversa parte de como a empresa controla a segurança do trabalho hoje. A AtlasLab mostra a primeira versão do AtlasLab SST para essa rotina.</p>
+                    </div>
+                    <a class="button button-primary" href="https://wa.me/5551995126599?text=Ol%C3%A1%2C%20quero%20uma%20demonstra%C3%A7%C3%A3o%20do%20AtlasLab%20SST." target="_blank" rel="noopener noreferrer">Solicitar demonstração</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="shell">
+            <div class="footer-grid">
+                <div class="footer-column footer-brand">
+                    <div class="brand-lockup">
+                        <img src="../images/atlaslab-logo.png" alt="AtlasLab" class="footer-logo" width="240" height="64" loading="lazy" decoding="async">
+                        <span class="brand-script brand-script--sst">SST</span>
+                    </div>
+                    <p>AtlasLab SST é o sistema de saúde e segurança do trabalho para exame, treinamento e EPI.</p>
+                </div>
+                <div class="footer-column">
+                    <h3>Nesta página</h3>
+                    <div class="footer-links">
+                        <a href="#produto">Produto</a>
+                        <a href="#escopo">Escopo</a>
+                        <a href="#ciclo">Implantação</a>
+                        <a href="../">Home</a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h3>Contato</h3>
+                    <div class="footer-links">
+                        <a href="https://wa.me/5551995126599" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+                        <a href="mailto:marcelorambomartins@gmail.com">marcelorambomartins@gmail.com</a>
+                    </div>
+                </div>
+            </div>
+            <p class="footer-note">© <span id="footer-year"></span> Atlas Soluções Digitais. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById("footer-year").textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>

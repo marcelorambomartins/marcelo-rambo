@@ -124,6 +124,43 @@ img {
     font-size: 1rem;
 }
 
+.brand-lockup {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 16px;
+}
+
+.brand-lockup .footer-logo {
+    width: auto;
+    height: 52px;
+    margin-bottom: 0;
+}
+
+.brand-script {
+    font-family: "Dancing Script", cursive;
+    font-weight: 700;
+    font-size: 2.15rem;
+    line-height: 0.85;
+    letter-spacing: 0;
+}
+
+.brand-script--erp {
+    color: #7dd3fc;
+}
+
+.brand-script--food {
+    color: #fb923c;
+}
+
+.brand-script--sst {
+    color: #2dd4bf;
+}
+
+.brand-script--academia {
+    color: #c084fc;
+}
+
 .site-nav {
     display: flex;
     align-items: center;
@@ -177,6 +214,27 @@ img {
 .hero {
     position: relative;
     padding: 52px 0 28px;
+}
+
+.product-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 28px;
+}
+
+.product-nav .button {
+    gap: 8px;
+    min-height: 52px;
+    padding: 6px 16px 6px 8px;
+}
+
+.product-nav .brand-logo {
+    height: 28px;
+}
+
+.product-nav .brand-script {
+    font-size: 1.7rem;
 }
 
 .hero-grid {
